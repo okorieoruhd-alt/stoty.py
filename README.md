@@ -1,0 +1,2 @@
+# stoty.py
+story.
